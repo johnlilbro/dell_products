@@ -1,0 +1,2 @@
+# Daily Dell product refresh at 8:00 AM
+0 8 * * * cd /home/john/sample_code/dell_products && /usr/bin/python3 scripts/daily_refresh.py >> /home/john/sample_code/dell_products/cron.log 2>&1
