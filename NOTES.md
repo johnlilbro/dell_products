@@ -11,7 +11,9 @@
 
 - Keep requests light
 - If denied repeatedly, stop trying for that cycle
-- Later we can add a search fallback and richer extraction
+- Use a few Dell storefront/category entry pages instead of broad crawling
+- Fallback from product-card extraction to product-ish link extraction
+- Later we can add a search fallback and richer per-product page extraction
 
 ## Notification goal
 
